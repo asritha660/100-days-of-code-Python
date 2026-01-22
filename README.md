@@ -2,13 +2,13 @@
 
 
 
-\# 100 Days of Code (Python)
+# 100 Days of Code (Python)
 
 
 
-\## Progress
+## Progress
 
-\- Day 01: Band Name Generator (input/output, strings) — `day-01`
+Day 01: Band Name Generator (input/output, strings) — `day-01`
 
 
 
